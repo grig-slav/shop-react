@@ -1,16 +1,76 @@
-# React + Vite
+# F7 Travel
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный проект для 9 класса: сайт туристического агентства F7 Travel, которое предлагает активные путешествия по России на квадроциклах, багги и снегоходах.
 
-Currently, two official plugins are available:
+## О проекте
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Сайт помогает посетителю познакомиться с направлениями, посмотреть доступные туры и технику, отфильтровать предложения по основным параметрам и отправить заявку на консультацию.
 
-## React Compiler
+## Возможности сайта
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Главная страница с описанием туристического клуба и его подхода к организации поездок.
+- Каталог туров с фильтрами по региону, виду техники, сезону, продолжительности и уровню сложности.
+- Каталог техники с характеристиками и фотографиями.
+- Разделы о команде, подарочных сертификатах и часто задаваемых вопросах.
+- Форма заявки с полями для имени, телефона и электронной почты.
+- Сохранение заявок в локальную демонстрационную базу данных.
 
-## Expanding the ESLint configuration
+## Используемые технологии
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React и JavaScript для интерфейса и логики.
+- Vite для запуска проекта и сборки.
+- React Router для переходов между страницами.
+- CSS Modules для оформления отдельных страниц.
+- JSON Server для демонстрационного REST API.
+- Файл `db.json` для хранения тестовых данных и заявок во время локального запуска.
+
+## Как запустить проект
+
+Нужен установленный Node.js и npm.
+
+1. Склонируйте репозиторий и перейдите в папку проекта.
+2. Установите зависимости:
+
+   ```bash
+   npm install
+   ```
+
+3. Откройте первый терминал и запустите демонстрационный API:
+
+   ```bash
+   npm run server
+   ```
+
+   Сервер данных будет доступен на `http://localhost:3001`.
+
+4. Откройте второй терминал и запустите сайт:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Перейдите по адресу, который Vite покажет в терминале. Обычно это `http://localhost:5173`.
+
+Для проверки production-сборки выполните:
+
+```bash
+npm run build
+```
+
+## Структура демонстрационной базы
+
+В `db.json` находятся данные для разделов сайта: `products`, `travelFeatures`, `filters`, `technik`, `bot`, `person`, `faqs`, `requests` и `users`.
+
+Новые заявки из форм сохраняются в коллекцию `requests`. Пользовательские и контактные данные в репозитории очищены: для демонстрации используйте только вымышленные значения.
+
+## Важные ограничения
+
+Это учебный прототип, а не готовая коммерческая система бронирования. На сайте нет онлайн-оплаты, подтверждения фактической доступности мест и подключения к CRM. JSON Server предназначен для локальной демонстрации и не обеспечивает защиту персональных данных. Не используйте публичную демонстрационную базу для хранения настоящих паролей, телефонов или адресов электронной почты.
+
+## Проверка сборки
+
+В репозитории настроен GitHub Actions workflow `.github/workflows/build.yml`. Он запускает установку зависимостей и production-сборку при изменениях в основной ветке и при открытии pull request.
+
+## Автор проекта
+
+Ученик 9 класса. ФИО, образовательную организацию и руководителя следует указать в пояснительной записке и на титульном слайде презентации.
