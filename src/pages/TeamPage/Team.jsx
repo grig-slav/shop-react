@@ -91,11 +91,7 @@ function Team() {
   ].join(' ');
 
   return (
-<<<<<<< HEAD
     <section className={styles.team} id="team">
-=======
-    <section className={styles.team} id='team'>
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
       <div className={styles.topBar}>
         <div className={`${styles.top} ${styles.animate}`}>
           <p className={styles.smart}>
@@ -114,11 +110,7 @@ function Team() {
         </p>
       </div>
 
-<<<<<<< HEAD
       <p className={`${styles.title} ${styles.animate}`}>
-=======
-      <p className={styles.title}>
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
         ЗА КАЧЕСТВО ОТВЕЧАЕТ
         <br />
         КОМАНДА F7 TRAVEL
