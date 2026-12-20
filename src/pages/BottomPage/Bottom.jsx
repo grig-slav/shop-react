@@ -386,7 +386,7 @@ if (fullyVisible) {
 
                 <p>
                   <a
-                    href="https://t.me..."
+                    href="https://t.me/f7travel"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -421,7 +421,7 @@ if (fullyVisible) {
 
                 <p>
                   <a
-                    href="https://vk.com..."
+                    href="https://vk.com/f7travel"
                     target="_blank"
                     rel="noreferrer"
                   >
