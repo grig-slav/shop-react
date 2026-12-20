@@ -10,7 +10,7 @@ function FaqPage() {
     const fetchData = async () => {
       try {
        
-        const response = await fetch("/db.json");
+        const response = await fetch("http://localhost:3001/faqs");
 
         if (!response.ok) {
           throw new Error(`Ошибка HTTP: \${response.status}`);
@@ -18,7 +18,7 @@ function FaqPage() {
 
         const data = await response.json();
 
-        const normalizedFaqs = (data.faqs || []).map((faq) => ({
+        const normalizedFaqs = (Array.isArray(data) ? data : []).map((faq) => ({
           ...faq,
           isExpanded: false,
         }));
