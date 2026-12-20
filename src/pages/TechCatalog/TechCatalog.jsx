@@ -106,7 +106,6 @@ const TechCatalog = () => {
 
   return (
     <div className={styles.techCatalogWrapper} id='rent'>
-<<<<<<< HEAD
       <div
         className={styles.techHeaders}
         ref={headersRef}
@@ -116,9 +115,6 @@ const TechCatalog = () => {
         onPointerLeave={endHeadersDrag}
         onPointerCancel={endHeadersDrag}
       >
-=======
-      <div className={styles.techHeaders}>
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
         {techList.map((item) => (
           <div
             key={item.id}
