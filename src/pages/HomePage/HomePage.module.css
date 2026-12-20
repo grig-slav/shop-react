@@ -142,15 +142,12 @@ background: rgba(139, 0, 0, 0.95);
   transition: background-color 0.5s ease;
   
 }
-<<<<<<< HEAD
 .cent:hover{
   background: rgba(139, 0, 0, 0.95);
   color: white;
   transition: background-color 0.5s ease;
 }
 
-=======
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
 .adventures {
   padding: 60px 4%;
   box-sizing: border-box;
