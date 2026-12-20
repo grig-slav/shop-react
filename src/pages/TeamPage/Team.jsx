@@ -10,7 +10,7 @@ function Team() {
   const [isAnimating, setIsAnimating] = useState(false);
 
   useEffect(() => {
-    fetch('/db.json')
+    fetch('http://localhost:3001/person')
       .then((res) => res.json())
       .then((data) => {
         const list = Array.isArray(data) ? data : data?.person;
