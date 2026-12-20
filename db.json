@@ -1,48 +1,5 @@
 {
-  "users": [
-    {
-      "id": "gQds2_fDFWA",
-      "name": "Вячеслав",
-      "phone": "+7(918) 060-18-68",
-      "email": "grigorevslav12@gmail.com",
-      "date": "2026-08-02T07:16:32.654Z"
-    },
-    {
-      "id": "3jOY4uxBc0Q",
-      "name": "s",
-      "phone": "213412431",
-      "email": "sdffav@gmail.com",
-      "date": "2026-08-09T09:23:11.924Z"
-    },
-    {
-      "id": "rYcOrzd6Y_M",
-      "name": "Вячеслав",
-      "phone": "+79883434234",
-      "email": "sdadf@gmail.com",
-      "date": "2026-08-09T09:40:28.862Z"
-    },
-    {
-      "id": "5gwxbCzxsfk",
-      "name": "wret",
-      "phone": "245234523452",
-      "email": "sdffav@gmail.com",
-      "date": "2026-08-09T09:42:08.321Z"
-    },
-    {
-      "id": "be5RMShFlcU",
-      "name": "Вячеслав",
-      "phone": "+7(918) 060-18-68",
-      "email": "grigorevslav12@gmail.com",
-      "date": "2026-08-09T13:58:37.797Z"
-    },
-    {
-      "id": "AgxjyYh3wpI",
-      "name": "Вячеслав",
-      "phone": "+7(918) 060-18-68",
-      "email": "grigorevslav12@gmail.com",
-      "date": "2026-08-18T17:37:05.531Z"
-    }
-  ],
+  "users": [],
   "products": [
     {
       "id": "1",
@@ -365,15 +322,7 @@
       "third": "Комфортное двухместное сиденье, современный ЖК дисплей, электронный реверс и пониженная передача"
     }
   ],
-  "requests": [
-    {
-      "name": "Вячеслав",
-      "phone": "123413412",
-      "email": "grigorevslav12@gmail.com",
-      "date": "2026-08-07T13:21:24.910Z",
-      "id": "gsWNz3S7C7I"
-    }
-  ],
+  "requests": [],
   "person": [
     {
       "id": "1",
