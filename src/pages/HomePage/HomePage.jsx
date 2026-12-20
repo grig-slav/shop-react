@@ -206,13 +206,8 @@ const filteredProducts = products.filter((prod) => {
           </div>
         </div>
 
-<<<<<<< HEAD
         <div className={styles.productall} id="calendar">
           <div className={`${styles.tx} ${styles.animate}`}>
-=======
-        <div className={styles.productall} id='calendar'>
-          <div className={styles.tx}>
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
             <div className={styles.top}>
               <p className={styles.smart}>F7TRAVEL | АКТИВНЫЕ ПУТЕШЕСТВИЯ</p>
               <p className={styles.smart1}>
