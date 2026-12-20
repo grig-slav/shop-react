@@ -1,4 +1,4 @@
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import styles from './HeaderPage.module.css';
 import OrderModal from '../OrderModal/OrderModal';
@@ -7,9 +7,6 @@ function HeaderPage() {
   
     const openModal = () => setIsModalOpen(true);
     const closeModal = () => setIsModalOpen(false);
-  const navigate = useNavigate();
-  const cart = JSON.parse(localStorage.getItem('cart')) || [];
-  const user = JSON.parse(localStorage.getItem('user'));
 
   const [prevScrollPos, setPrevScrollPos] = useState(0);
   const [visible, setVisible] = useState(true);
@@ -35,13 +32,6 @@ function HeaderPage() {
     window.addEventListener('scroll', handleScrollEvent);
     return () => window.removeEventListener('scroll', handleScrollEvent);
   }, [prevScrollPos]);
-
-  const logout = () => {
-    localStorage.removeItem('user');
-    navigate('/login');
-  };
-
-  const cartCount = cart.reduce((sum, item) => sum + item.count, 0);
 
   const navItems = [
     { id: 'calendar', label: 'Календарь путешествий' },
