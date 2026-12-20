@@ -17,18 +17,10 @@ function FaqPage() {
         }
 
         const data = await response.json();
-<<<<<<< HEAD
 
         const normalizedFaqs = (data.faqs || []).map((faq) => ({
           ...faq,
           isExpanded: false,
-=======
-        
-
-        const normalizedFaqs = (data.faqs || []).map(faq => ({
-          ...faq,
-          isExpanded: false 
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
         }));
 
         setFaqs(normalizedFaqs);
@@ -95,7 +87,6 @@ function FaqPage() {
     <main className={styles.container}>
       <section className={styles.faq}>
         <div className={styles.main}>
-<<<<<<< HEAD
 
           <header className={`${styles.tx} ${styles.animate}`}>
             <div className={styles.top}>
@@ -160,40 +151,6 @@ function FaqPage() {
                       role="region"
                       aria-hidden={!faq.isExpanded}
                     >
-=======
-          <div className={styles.tx}>
-            <div className={styles.top}>
-              <p className={styles.smart}>F7TRAVEL | АКТИВНЫЕ ПУТЕШЕСТВИЯ</p>
-              
-              <p className={styles.smart1}>КАЧЕСТВО, ОПЕРЕЖАЮЩЕЕ ОЖИДАНИЯ.</p>
-            </div>
-            <p className={styles.smart12}>007 ОТВЕТЫ НА ВОПРОСЫ</p>
-          </div>
-          
-          <div className={styles.titletxt}>
-            <p className={styles.title}>ЧАСТО ЗАДАВАЕМЫЕ<br /> ВОПРОСЫ</p>
-          </div>
-
-          <div className={styles.accordion}>
-            {faqs.length === 0 ? (
-              <p className={styles.noData}>Нет данных FAQ</p>
-            ) : (
-              faqs.map((faq) => (
-                <div key={faq.id} className={styles.accordionItem}>
-                  <button
-                    className={`${styles.accordionHeader} ${faq.isExpanded ? styles.active : ""}`}
-                    onClick={() => toggleFaq(faq.id)}
-                    type="button"
-                    aria-expanded={faq.isExpanded}
-                    aria-controls={`content-\${faq.id}`}
-                  >
-                    <span>{faq.question}</span>
-                    <span className={styles.icon}>{faq.isExpanded ? "−" : "+"}</span>
-                  </button>
-
-                  {faq.isExpanded && (
-                    <div id={`content-\${faq.id}`} className={styles.accordionContent} role="region" aria-hidden={!faq.isExpanded}>
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
                       <p>{faq.answer}</p>
                     </div>
                   )}
@@ -201,16 +158,10 @@ function FaqPage() {
               ))
             )}
           </div>
-<<<<<<< HEAD
 
         </div>
       </section>
     </main>
-=======
-        </div>
-      </div>
-    </div>
->>>>>>> f893ec0e893b99bc3009e442f30b7c6b9e0df77f
   );
 }
 
