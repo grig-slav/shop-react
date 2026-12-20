@@ -174,7 +174,7 @@ if (fullyVisible) {
 
     try {
       const response = await fetch(
-        'http://localhost:3001/api/save',
+        'http://localhost:3001/requests',
         {
           method: 'POST',
           headers: {
