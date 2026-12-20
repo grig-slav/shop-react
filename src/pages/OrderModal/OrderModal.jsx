@@ -15,7 +15,7 @@ const OrderModal = ({ isOpen, onClose }) => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await fetch('http://localhost:3001/users', {
+      const response = await fetch('http://localhost:3001/requests', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
